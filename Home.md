@@ -81,3 +81,8 @@ https://ade.googlesyndication.com/ddm/activity_ext/dc_pubid=2;dc_exteid=13965225
 
 https://github.com/ghostery/adblocker
 里面的规则
+
+
+
+
+https://github.com/nikita-suyazov/is-youtube-channel-monetized-chrome-extension
